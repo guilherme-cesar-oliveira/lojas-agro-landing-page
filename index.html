@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lojas Agro | O Verdadeiro Supermercado Agropecuario</title>
+    <meta
+      name="description"
+      content="Landing page oficial das Lojas Agro. Desde 1980 em Jarinu e Itatiba com produtos agropecuarios, racoes, medicamentos, jardinagem, piscina, ferramentas, limpeza e muito mais."
+    />
+    <meta
+      property="og:title"
+      content="Lojas Agro | O Verdadeiro Supermercado Agropecuario"
+    />
+    <meta
+      property="og:description"
+      content="Conheca a rede Lojas Agro, descubra as unidades, horarios, contatos e fale agora pelo WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/loja-jarinu.jpg" />
+    <meta name="theme-color" content="#f4b231" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/images/logo-lojas-agro.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path
+          d="M7 17L17 7M9 7h8v8"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.5 3.5A11.3 11.3 0 0 0 2.6 17.1L1 23l6.1-1.6a11.2 11.2 0 0 0 5.3 1.4h.1A11.5 11.5 0 0 0 24 11.4a11.2 11.2 0 0 0-3.5-7.9Zm-8 17.2h-.1a9.2 9.2 0 0 1-4.7-1.3l-.3-.2-3.6.9 1-3.5-.2-.4a9.2 9.2 0 1 1 7.9 4.5Zm5-6.8c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.1-.8 1-1 1.2-.3.2-.6.1a7.5 7.5 0 0 1-2.2-1.3 8.3 8.3 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.5-.5.3-.5a.6.6 0 0 0 0-.6c-.1-.2-.7-1.8-1-2.4-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.3 3.3 0 0 0-1 2.5A5.7 5.7 0 0 0 8 14.3a13 13 0 0 0 5 4.4c.7.3 1.2.5 1.7.6a4 4 0 0 0 1.8.1 3.1 3.1 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c0-.1-.2-.2-.5-.4Z"
+        />
+      </symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24">
+        <path
+          d="M12 21s-6.75-7.2-6.75-12a6.75 6.75 0 1 1 13.5 0c0 4.8-6.75 12-6.75 12Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+        <circle
+          cx="12"
+          cy="9"
+          r="2.25"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle
+          cx="12"
+          cy="12"
+          r="8.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+        />
+        <path
+          d="M12 7.7v4.7l3.2 1.8"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M7 3.5h10A2.5 2.5 0 0 1 19.5 6v12A2.5 2.5 0 0 1 17 20.5H7A2.5 2.5 0 0 1 4.5 18V6A2.5 2.5 0 0 1 7 3.5Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+        />
+        <path
+          d="M10 6.8h4M12 17.2h.01"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <path
+          d="M4 6.5h16v11H4z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+        />
+        <path
+          d="m4.8 7.4 7.2 5.4 7.2-5.4"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24">
+        <path
+          d="M8 7V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M4 8h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+        <path
+          d="M4 12h16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-store" viewBox="0 0 24 24">
+        <path
+          d="M5 8.5 6.8 4h10.4L19 8.5M4.5 8.5h15v2a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-2Zm2 4h11v7H6.5z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24">
+        <path
+          d="M5 20c10 0 14-4.2 14-14C9 6 5 10.2 5 20Zm0 0c0-6.2 4.1-10.3 10.3-10.3"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path
+          d="m12 3 7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-drop" viewBox="0 0 24 24">
+        <path
+          d="M12 3s-5 5.6-5 9a5 5 0 0 0 10 0c0-3.4-5-9-5-9Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24">
+        <path
+          d="m14.7 6.3-2.4 2.4 3 3 2.4-2.4a4.2 4.2 0 0 0-5.5-5.5L9.6 6.4a4.2 4.2 0 0 0-1 4.2L3 16.2 5.8 19l5.6-5.6a4.2 4.2 0 0 0 4.2-1l2.6-2.6"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.7"
+        />
+      </symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24">
+        <path
+          d="m12 3 1.1 3 3 1.1-3 1.1-1.1 3-1.1-3-3-1.1 3-1.1L12 3Zm-6 9 .8 2.2L9 15l-2.2.8L6 18l-.8-2.2L3 15l2.2-.8L6 12Zm11 2 .8 2.2L20 17l-2.2.8L17 20l-.8-2.2L14 17l2.2-.8.8-2.2Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.7"
+        />
+      </symbol>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path
+          d="m4 10.5 8-6.5 8 6.5V20H4v-9.5Zm5 9v-5h6v5"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24">
+        <path
+          d="M13.2 2 5 13.2h5.4L10.8 22 19 10.8h-5.4L13.2 2Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.9"
+        />
+      </symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M13.1,8.1H15L14.9,6H13c-1.5,0-2.7,1.3-2.7,3v1.2H8.2v2h2.1v5.9h2.3v-5.9H15v-2h-2.4V8.8 C12.6,8.4,12.9,8.1,13.1,8.1z"
+        />
+        <path
+          fill="currentColor"
+          d="M12-0.1c-6.7,0-12,5.4-12,12c0,6.7,5.4,12,12,12c6.7,0,12-5.4,12-12C24.1,5.3,18.7-0.1,12-0.1z M15,8.1h-1.9 c-0.2,0-0.5,0.3-0.5,0.7v1.4H15v2h-2.4v5.9h-2.3v-5.9H8.2v-2h2.1V9c0-1.7,1.2-3,2.7-3h1.9L15,8.1L15,8.1z"
+        />
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M15.7,7.5c-0.5,0-0.8,0.4-0.8,0.8s0.4,0.8,0.8,0.8s0.8-0.4,0.8-0.8C16.5,7.9,16.1,7.5,15.7,7.5z"
+        />
+        <path
+          fill="currentColor"
+          d="M17.7,6.3C17.4,6,17,5.7,16.5,5.5c-0.4-0.2-0.9-0.3-1.7-0.3c-0.7,0-1,0-2.8,0s-2.1,0-2.8,0 c-0.7,0-1.2,0.1-1.7,0.3C7,5.7,6.6,6,6.3,6.3C5.9,6.7,5.6,7.1,5.5,7.5C5.3,8,5.2,8.5,5.2,9.2c0,0.7,0,1,0,2.8s0,2.1,0,2.8 c0,0.7,0.1,1.2,0.3,1.7c0.2,0.5,0.4,0.9,0.8,1.2c0.3,0.4,0.8,0.6,1.2,0.8c0.4,0.2,0.9,0.3,1.7,0.3c0.7,0,1,0,2.8,0 c1.9,0,2.1,0,2.8,0c0.7,0,1.2-0.1,1.7-0.3c0.9-0.4,1.7-1.1,2-2c0.2-0.4,0.3-0.9,0.3-1.7c0-0.7,0-1,0-2.8s0-2.1,0-2.8 c0-0.7-0.1-1.2-0.3-1.7C18.4,7.1,18.1,6.7,17.7,6.3z M17.6,14.8c0,0.7-0.1,1-0.2,1.3c-0.2,0.6-0.7,1.1-1.3,1.3 c-0.2,0.1-0.6,0.2-1.3,0.2c-0.7,0-0.9,0-2.8,0c-1.8,0-2.1,0-2.8,0c-0.7,0-1-0.1-1.3-0.2c-0.3-0.1-0.6-0.3-0.8-0.5 c-0.2-0.2-0.4-0.5-0.5-0.8c-0.1-0.2-0.2-0.6-0.2-1.3c0-0.7,0-0.9,0-2.8c0-1.8,0-2.1,0-2.8c0-0.7,0.1-1,0.2-1.3 c0.1-0.3,0.3-0.6,0.5-0.8C7.4,7,7.6,6.8,7.9,6.7c0.2-0.1,0.6-0.2,1.3-0.2c0.7,0,0.9,0,2.8,0c1.8,0,2.1,0,2.8,0c0.7,0,1,0.1,1.3,0.2 c0.3,0.1,0.6,0.3,0.8,0.5c0.2,0.2,0.4,0.5,0.5,0.8c0.1,0.2,0.2,0.6,0.2,1.3c0,0.7,0,0.9,0,2.8C17.6,13.9,17.6,14.1,17.6,14.8z"
+        />
+        <path
+          fill="currentColor"
+          d="M12,8.5c-2,0-3.5,1.6-3.5,3.5s1.6,3.5,3.5,3.5c2,0,3.5-1.6,3.5-3.5S14,8.5,12,8.5z M12,14.3 c-1.3,0-2.3-1-2.3-2.3s1-2.3,2.3-2.3s2.3,1,2.3,2.3S13.3,14.3,12,14.3z"
+        />
+        <path
+          fill="currentColor"
+          d="M12,0C5.4,0,0,5.4,0,12s5.4,12,12,12s12-5.4,12-12S18.6,0,12,0z M18.8,14.9c0,0.7-0.1,1.2-0.3,1.7c-0.4,0.9-1.1,1.7-2,2 c-0.4,0.2-0.9,0.3-1.7,0.3c-0.7,0-1,0-2.8,0c-1.9,0-2.1,0-2.8,0c-0.7,0-1.2-0.1-1.7-0.3c-0.5-0.2-0.9-0.4-1.2-0.8 c-0.4-0.3-0.6-0.8-0.8-1.2c-0.2-0.4-0.3-0.9-0.3-1.7c0-0.7,0-1,0-2.8s0-2.1,0-2.8c0-0.7,0.1-1.2,0.3-1.7c0.2-0.5,0.4-0.9,0.8-1.2 C6.6,6,7,5.7,7.5,5.5c0.4-0.2,0.9-0.3,1.7-0.3c0.7,0,1,0,2.8,0s2.1,0,2.8,0c0.7,0,1.2,0.1,1.7,0.3C17,5.7,17.4,6,17.7,6.3 c0.4,0.3,0.6,0.8,0.8,1.2c0.2,0.4,0.3,0.9,0.3,1.7c0,0.7,0,1,0,2.8S18.9,14.2,18.8,14.9z"
+        />
+      </symbol>
+    </svg>
+
+    <div class="page-shell">
+      <header class="site-header" data-header>
+        <div class="container header-inner">
+          <a class="brand" href="#inicio" aria-label="Ir para o inicio">
+            <img
+              src="assets/images/logo-lojas-agro.png"
+              alt="Logotipo Lojas Agro"
+              class="brand-logo"
+            />
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            data-nav-toggle
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" id="primary-navigation" data-nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#rede">A rede</a>
+            <a href="#departamentos">Departamentos</a>
+            <a href="#lojas">Lojas</a>
+            <a href="#contato">Contato</a>
+            <a class="nav-cta" href="#contato">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-mail"></use>
+              </svg>
+              <span>Fale com a equipe</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="inicio">
+          <div class="hero-backdrop"></div>
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <span class="eyebrow">Desde 1980 servindo Jarinu, Itatiba e regiao</span>
+              <h1>
+                O verdadeiro
+                <span>supermercado agropecuario</span>
+              </h1>
+              <p class="hero-text">
+                Produtos agropecuarios, racoes, medicamentos, jardinagem,
+                piscina, ferramentas, limpeza e muito mais em uma pagina
+                pensada para vender melhor, responder rapido e levar o cliente
+                direto para a unidade certa.
+              </p>
+
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-whatsapp-toggle>
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-whatsapp"></use>
+                  </svg>
+                  <span>Falar no WhatsApp</span>
+                </button>
+                <a class="button button-secondary" href="#lojas">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow"></use>
+                  </svg>
+                  <span>Conhecer as lojas</span>
+                </a>
+              </div>
+
+              <ul class="hero-pills" aria-label="Destaques das Lojas Agro">
+                <li>
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-store"></use>
+                  </svg>
+                  <span>2 unidades em SP</span>
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-clock"></use>
+                  </svg>
+                  <span>Atendimento diario</span>
+                </li>
+                <li>
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-whatsapp"></use>
+                  </svg>
+                  <span>Equipe pronta no WhatsApp</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="hero-visual reveal reveal-delay-1">
+              <div class="hero-card hero-card-main">
+                <img
+                  src="assets/images/loja-jarinu.jpg"
+                  alt="Fachada da Agro VIPS em Jarinu"
+                />
+                <div class="hero-card-copy">
+                  <span>Loja 01</span>
+                  <strong>Agro VIPS | Jarinu</strong>
+                </div>
+              </div>
+
+              <div class="hero-card hero-card-side">
+                <img
+                  src="assets/images/loja-itatiba.jpg"
+                  alt="Fachada da Agro Itatiba"
+                />
+                <div class="hero-card-copy">
+                  <span>Loja 02</span>
+                  <strong>Agro Itatiba</strong>
+                </div>
+              </div>
+
+              <div class="hero-badge badge-top">
+                <strong>1980</strong>
+                <span>Origem da rede em Jarinu</span>
+              </div>
+
+              <div class="hero-badge badge-bottom">
+                <strong>2 cidades</strong>
+                <span>Jarinu e Itatiba com contato direto</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story section" id="rede">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Conheca a rede</span>
+              <h2>Uma historia de bairro com energia de marca grande.</h2>
+              <p>
+                A Lojas Agro nasceu como pioneira em Jarinu e cresceu com uma
+                proposta clara: concentrar variedade, atendimento proximo e
+                acesso facil para quem precisa resolver a rotina do campo, da
+                casa e do pet em um so lugar.
+              </p>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline-card reveal">
+                <span class="timeline-year">1980</span>
+                <h3>Agro VIPS abre as portas</h3>
+                <p>
+                  A primeira unidade comeca na esquina das ruas Jose de Moura e
+                  XV de Novembro e se torna referencia no ramo em Jarinu.
+                </p>
+              </article>
+
+              <article class="timeline-card reveal reveal-delay-1">
+                <span class="timeline-year">1999</span>
+                <h3>Novo endereco, mesma forca</h3>
+                <p>
+                  A Agro VIPS encontra seu endereco definitivo na Avenida Angelo
+                  Bernucci, onde segue atendendo ate hoje.
+                </p>
+              </article>
+
+              <article class="timeline-card reveal reveal-delay-2">
+                <span class="timeline-year">Hoje</span>
+                <h3>Rede em movimento</h3>
+                <p>
+                  A segunda unidade em Itatiba amplia o alcance da marca com
+                  acesso facilitado para quem chega pela regiao.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="categories section" id="departamentos">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Mix de produtos</span>
+              <h2>Departamentos que seguram a rotina inteira.</h2>
+              <p>
+                O discurso da marca ja e forte no site atual. Aqui ele vira uma
+                vitrine mais direta, contemporanea e facil de escanear.
+              </p>
+            </div>
+
+            <div class="category-grid">
+              <article class="category-card reveal">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-leaf"></use>
+                  </svg>
+                </div>
+                <h3>Racoes</h3>
+                <p>Linhas para nutricao animal com giro rapido e compra facil.</p>
+              </article>
+              <article class="category-card reveal reveal-delay-1">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-shield"></use>
+                  </svg>
+                </div>
+                <h3>Medicamentos</h3>
+                <p>Itens essenciais para o cuidado agropecuario do dia a dia.</p>
+              </article>
+              <article class="category-card reveal reveal-delay-2">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-sparkles"></use>
+                  </svg>
+                </div>
+                <h3>Jardinagem</h3>
+                <p>Produtos para cultivo, paisagismo e manutencao verde.</p>
+              </article>
+              <article class="category-card reveal">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-drop"></use>
+                  </svg>
+                </div>
+                <h3>Piscina</h3>
+                <p>Solucao pratica para limpeza, tratamento e conservacao.</p>
+              </article>
+              <article class="category-card reveal reveal-delay-1">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-wrench"></use>
+                  </svg>
+                </div>
+                <h3>Ferramentas</h3>
+                <p>Base util para obras leves, manutencao e pequenos reparos.</p>
+              </article>
+              <article class="category-card reveal reveal-delay-2">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-sparkles"></use>
+                  </svg>
+                </div>
+                <h3>Limpeza</h3>
+                <p>Produtos que conectam o agro com a rotina da casa e do negocio.</p>
+              </article>
+              <article class="category-card reveal">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-home"></use>
+                  </svg>
+                </div>
+                <h3>Construcao</h3>
+                <p>Itens que reforcam a proposta de supermercado agropecuario.</p>
+              </article>
+              <article class="category-card reveal reveal-delay-1">
+                <div class="category-icon">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-bolt"></use>
+                  </svg>
+                </div>
+                <h3>Eletrica e Hidraulica</h3>
+                <p>Mais conveniencia para o cliente resolver tudo no mesmo lugar.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="stores section" id="lojas">
+          <div class="container">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Unidades</span>
+              <h2>Duas lojas, dois fluxos de contato, uma identidade so.</h2>
+              <p>
+                Cada unidade ganha um bloco proprio com narrativa, servico,
+                endereco e CTA rapido. O objetivo aqui e passar mais presenca e
+                tirar o aspecto de grade generica do layout anterior.
+              </p>
+            </div>
+
+            <div class="store-grid">
+              <article class="store-card reveal">
+                <div class="store-shell">
+                  <div class="store-media">
+                    <img
+                      src="assets/images/loja-jarinu.jpg"
+                      alt="Fachada da Agro VIPS Jarinu"
+                    />
+                    <div class="store-badge">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="#i-store"></use>
+                      </svg>
+                      <span>Pioneira em Jarinu desde 1980</span>
+                    </div>
+                  </div>
+
+                  <div class="store-content">
+                    <div class="store-header">
+                      <div>
+                        <span class="store-kicker">Loja 01</span>
+                        <h3>Agro VIPS</h3>
+                      </div>
+                      <div class="store-city">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-map-pin"></use>
+                        </svg>
+                        <span>Jarinu - SP</span>
+                      </div>
+                    </div>
+
+                    <p class="store-summary">
+                      A primeira unidade da rede abriu em 1980 e segue na
+                      Avenida Angelo Bernucci como referencia para Jarinu e
+                      regiao.
+                    </p>
+
+                    <div class="store-info-list">
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-map-pin"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Endereco</span>
+                          <strong>Av. Angelo Bernucci, 312 - Jarinu - SP</strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-clock"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Horario</span>
+                          <strong>Segunda a sabado das 08h as 18h</strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-sparkles"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Fim de semana</span>
+                          <strong>Domingos e feriados das 08h as 12h</strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-phone"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Contato</span>
+                          <strong>
+                            WhatsApp 11 94052-7014
+                            <br />
+                            Telefones (11) 4016-4289 | (11) 4016-4910
+                          </strong>
+                        </div>
+                      </article>
+                    </div>
+
+                    <div class="store-actions">
+                      <a
+                        class="button button-primary"
+                        href="https://api.whatsapp.com/send?phone=5511940527014"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-whatsapp"></use>
+                        </svg>
+                        <span>Chamar no WhatsApp</span>
+                      </a>
+                      <a
+                        class="button button-secondary"
+                        href="https://www.google.com/maps?q=Av.+Angelo+Bernucci,+312+-+Jarinu+-+SP"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-arrow"></use>
+                        </svg>
+                        <span>Como chegar</span>
+                      </a>
+                    </div>
+
+                    <p class="store-note">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="#i-clock"></use>
+                      </svg>
+                      <span>
+                        Exceto em 25/12 e 01/01, conforme informacao publicada
+                        no site atual.
+                      </span>
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="store-card store-card-reverse reveal reveal-delay-1">
+                <div class="store-shell">
+                  <div class="store-media">
+                    <img
+                      src="assets/images/loja-itatiba.jpg"
+                      alt="Fachada da Agro Itatiba"
+                    />
+                    <div class="store-badge">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="#i-store"></use>
+                      </svg>
+                      <span>Acesso facil para toda a regiao</span>
+                    </div>
+                  </div>
+
+                  <div class="store-content">
+                    <div class="store-header">
+                      <div>
+                        <span class="store-kicker">Loja 02</span>
+                        <h3>Agro Itatiba</h3>
+                      </div>
+                      <div class="store-city">
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-map-pin"></use>
+                        </svg>
+                        <span>Itatiba - SP</span>
+                      </div>
+                    </div>
+
+                    <p class="store-summary">
+                      A segunda unidade foi pensada para facilitar o acesso de
+                      quem chega a Itatiba vindo de Campinas, Braganca, Jarinu,
+                      Atibaia, Jundiai, Louveira e regiao.
+                    </p>
+
+                    <div class="store-info-list">
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-map-pin"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Endereco</span>
+                          <strong>Rua Luiz Scavone, 1003 - Itatiba - SP</strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-clock"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Horario</span>
+                          <strong>Segunda a sexta-feira das 08h as 18h</strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-sparkles"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Fim de semana</span>
+                          <strong>
+                            Sabado das 08h as 17h
+                            <br />
+                            Domingos e feriados das 08h as 12h
+                          </strong>
+                        </div>
+                      </article>
+
+                      <article class="store-info-item">
+                        <div class="store-info-icon">
+                          <svg class="icon" aria-hidden="true">
+                            <use href="#i-phone"></use>
+                          </svg>
+                        </div>
+                        <div>
+                          <span>Contato</span>
+                          <strong>WhatsApp 11 98868-3201</strong>
+                        </div>
+                      </article>
+                    </div>
+
+                    <div class="store-actions">
+                      <a
+                        class="button button-primary"
+                        href="https://api.whatsapp.com/send?phone=5511988683201"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-whatsapp"></use>
+                        </svg>
+                        <span>Chamar no WhatsApp</span>
+                      </a>
+                      <a
+                        class="button button-secondary"
+                        href="https://www.google.com/maps?q=Rua+Luiz+Scavone,+1003+-+Itatiba+-+SP"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <svg class="icon" aria-hidden="true">
+                          <use href="#i-arrow"></use>
+                        </svg>
+                        <span>Como chegar</span>
+                      </a>
+                    </div>
+
+                    <p class="store-note">
+                      <svg class="icon" aria-hidden="true">
+                        <use href="#i-clock"></use>
+                      </svg>
+                      <span>
+                        Unidade divulgada como aberta em todos os feriados,
+                        inclusive Natal e Ano Novo, segundo o site atual.
+                      </span>
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer section" id="contato">
+        <div class="container footer-shell">
+          <div class="footer-intro reveal">
+            <span class="eyebrow">Contato, redes e recrutamento</span>
+            <h2>Escolha o canal e fale com a Lojas Agro.</h2>
+            <p>
+              O bloco final agora concentra tudo o que importa sem virar uma
+              segunda coluna pesada: contato comercial, redes sociais,
+              recrutamento e acesso rapido as duas unidades.
+            </p>
+          </div>
+
+          <div class="footer-pills reveal reveal-delay-1">
+            <a
+              class="footer-pill"
+              href="https://api.whatsapp.com/send?phone=5511940527014"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-whatsapp"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>WhatsApp Jarinu</strong>
+                <span>11 94052-7014</span>
+              </span>
+            </a>
+
+            <a
+              class="footer-pill"
+              href="https://api.whatsapp.com/send?phone=5511988683201"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-whatsapp"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>WhatsApp Itatiba</strong>
+                <span>11 98868-3201</span>
+              </span>
+            </a>
+
+            <a class="footer-pill" href="mailto:vendas@lojasagro.com.br">
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-mail"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>Vendas</strong>
+                <span>vendas@lojasagro.com.br</span>
+              </span>
+            </a>
+
+            <a class="footer-pill" href="mailto:compras@lojasagro.com.br">
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-mail"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>Compras</strong>
+                <span>compras@lojasagro.com.br</span>
+              </span>
+            </a>
+
+            <a
+              class="footer-pill"
+              href="https://facebook.com/lojasagro"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-facebook"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>Facebook</strong>
+                <span>@lojasagro</span>
+              </span>
+            </a>
+
+            <a
+              class="footer-pill"
+              href="https://instagram.com/lojas.agro"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-instagram"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>Instagram</strong>
+                <span>@lojas.agro</span>
+              </span>
+            </a>
+
+            <a
+              class="footer-pill"
+              href="http://www.lojasagro.com.br/trabalheconosco"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="footer-pill-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-briefcase"></use>
+                </svg>
+              </span>
+              <span>
+                <strong>Trabalhe conosco</strong>
+                <span>Abrir pagina de vagas</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="footer-base reveal reveal-delay-2">
+            <p>
+              Lojas Agro. Desde 1980 conectando variedade, proximidade e
+              resposta rapida para Jarinu, Itatiba e regiao.
+            </p>
+            <span>&copy; <span id="year"></span> Lojas Agro.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <aside class="whatsapp-drawer" data-whatsapp-drawer aria-hidden="true">
+      <div class="whatsapp-drawer-card">
+        <p>Fale agora com a unidade mais proxima:</p>
+        <a
+          href="https://api.whatsapp.com/send?phone=5511940527014"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-whatsapp"></use>
+          </svg>
+          <span>Jarinu | Loja 01</span>
+        </a>
+        <a
+          href="https://api.whatsapp.com/send?phone=5511988683201"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-whatsapp"></use>
+          </svg>
+          <span>Itatiba | Loja 02</span>
+        </a>
+      </div>
+    </aside>
+
+    <button
+      class="whatsapp-fab"
+      type="button"
+      aria-label="Abrir opcoes de WhatsApp"
+      data-whatsapp-toggle
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M20.5 3.5A11.3 11.3 0 0 0 2.6 17.1L1 23l6.1-1.6a11.2 11.2 0 0 0 5.3 1.4h.1A11.5 11.5 0 0 0 24 11.4a11.2 11.2 0 0 0-3.5-7.9Zm-8 17.2h-.1a9.2 9.2 0 0 1-4.7-1.3l-.3-.2-3.6.9 1-3.5-.2-.4a9.2 9.2 0 1 1 7.9 4.5Zm5-6.8c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.1-.8 1-1 1.2-.3.2-.6.1a7.5 7.5 0 0 1-2.2-1.3 8.3 8.3 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.5-.5.3-.5a.6.6 0 0 0 0-.6c-.1-.2-.7-1.8-1-2.4-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.3 3.3 0 0 0-1 2.5A5.7 5.7 0 0 0 8 14.3a13 13 0 0 0 5 4.4c.7.3 1.2.5 1.7.6a4 4 0 0 0 1.8.1 3.1 3.1 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c0-.1-.2-.2-.5-.4Z"
+        />
+      </svg>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
